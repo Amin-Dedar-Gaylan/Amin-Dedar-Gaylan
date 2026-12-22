@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Amin Dedar Gaylan 👋
 
-<!--
-**Amin-Dedar-Gaylan/Amin-Dedar-Gaylan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+First-year student, Software and Informatics Engineering,
+Salahaddin University-Erbil.
 
-Here are some ideas to get you started:
+## Skills
+- Java (learning)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Languages
+- Kurdish
+- English (basic)
+
+## Contact
+- Email: amindedargaylan@gmail.com
